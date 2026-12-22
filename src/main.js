@@ -12,7 +12,7 @@
   burger.onclick = () => menu(!top.classList.contains('open'));
   $('.links').onclick = e => { if (e.target.closest('a')) menu(false); };
   addEventListener('keydown', e => { if (e.key === 'Escape' && top.classList.contains('open')) { menu(false); burger.focus(); } });
-  matchMedia('(min-width:1121px)').addEventListener('change', () => menu(false));
+  matchMedia('(min-width:1181px)').addEventListener('change', () => menu(false));
 
   // Language: remember the choice and stay in the same section
   const secs = $$('section[id]');
@@ -55,6 +55,7 @@
   const [b1, b2] = [$('.b1', big), $('.b2', big)], waves = $$('.waves path'), waveBox = $('.waves');
   const work = $('.work'), rail = $('.rail'), track = $('.track');
   const steps = $('.steps'), para = $$('[data-p]'), reels = $$('[data-x]'), reelBox = $('.reels');
+  const pack = $('.pack');
   const wide = matchMedia('(min-width:900px) and (min-height:600px)');
   let vw, vh, travel = 0, dx = 0, dy = 0;
 
@@ -96,6 +97,8 @@
     for (const el of para) { const r = el.parentNode.getBoundingClientRect(); if (r.top < vh && r.bottom > 0) el.style.transform = `translateY(${(r.top + r.height / 2 - vh / 2) * el.dataset.p}px)`; }
     const rb = reelBox.getBoundingClientRect();
     if (rb.top < vh && rb.bottom > 0) { const q = (vh - rb.top) / (vh + rb.height); reels.forEach(r => r.style.transform = `translateX(${q * r.dataset.x * vw * .42}px)`); }
+    const pk = pack.getBoundingClientRect();
+    if (pk.top < vh * 1.1 && pk.bottom > 0) pack.style.setProperty('--j', (1 - span(vh - pk.top, vh * .12, vh * .6)).toFixed(3));
     const sb = screen.getBoundingClientRect();
     if (sb.top < vh * 1.3 && sb.bottom > 0) screen.style.transform = `scale(${.72 + .28 * span(vh - sb.top, 0, vh * .7)})`;
     const st = steps.getBoundingClientRect();

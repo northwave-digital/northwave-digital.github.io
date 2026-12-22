@@ -14,7 +14,7 @@ export const content = {
     title: 'Northwave Digital: websites, designs and marketing',
     desc: 'Northwave Digital is a digital agency in Port Said, Egypt, working worldwide. We design and build websites, create social media designs, write content and run digital marketing.',
     skip: 'Skip to content', menu: 'Menu', langs: 'Language',
-    nav: { about: 'About', services: 'Services', help: 'How we help', work: 'Work', process: 'Process', contact: 'Contact' },
+    nav: { about: 'About', services: 'Services', start: 'Packages', help: 'How we help', work: 'Work', process: 'Process', contact: 'Contact' },
     hero: { h: 'Websites, designs & marketing that <em>bring you clients.</em>', p: 'A digital agency in Port Said, Egypt, working with businesses worldwide.', cta: 'Chat on WhatsApp', work: 'See our work' },
     statement: 'One team for your website, your visuals and your marketing.',
     about: {
@@ -34,9 +34,15 @@ export const content = {
       ],
       plan: 'A month of content, planned ahead',
     },
+    start: {
+      h: 'Starting a business? Start it right.', p: 'We support startups and small business owners with complete packages at prices that suit a new business. Your website, your brand identity and your marketing content are made together, so clients can find you from the start.',
+      parts: [['Your website', 'Designed and built for your business, mobile-friendly and easy to update.'], ['Your brand identity', 'Logo, colours, cover images and post templates in one brand kit.'], ['Your marketing content', 'Posts, copy and a content plan that bring people to you.']],
+      note: 'We agree on what’s included and the price before we start.', cta: 'Ask about packages', msg: 'Hello Northwave Digital, I’m starting a business and I’d like to know about your packages.',
+    },
     help: {
       h: 'How can we help you?', p: 'Pick what sounds like your business. We’ll write the WhatsApp message for you.',
       list: [
+        ['I’m just starting my business', 'We put your website, identity and content in one package, at a price that suits a new business.', 'A package for a new business'],
         ['I don’t have a website yet', 'We design and build one that fits your business, and set up your domain and email.', 'A new website'],
         ['My website looks outdated', 'We redesign it to be fast, mobile-friendly and easy to update.', 'Redesigning our website'],
         ['My posts don’t look professional', 'We create posts, stories and ads that match your brand.', 'Social media designs'],
@@ -82,7 +88,7 @@ export const content = {
     title: 'نورث ويف ديجيتال: مواقع وتصميمات وتسويق',
     desc: 'نورث ويف ديجيتال وكالة رقمية في بورسعيد، مصر، تعمل مع العملاء حول العالم. نصمم ونبرمج المواقع، ونصمم السوشيال ميديا، ونكتب المحتوى، وندير التسويق الرقمي.',
     skip: 'انتقل إلى المحتوى', menu: 'القائمة', langs: 'اللغة',
-    nav: { about: 'من نحن', services: 'خدماتنا', help: 'كيف نساعدك', work: 'أعمالنا', process: 'طريقة العمل', contact: 'تواصل معنا' },
+    nav: { about: 'من نحن', services: 'خدماتنا', start: 'الباقات', help: 'كيف نساعدك', work: 'أعمالنا', process: 'طريقة العمل', contact: 'تواصل معنا' },
     hero: { h: 'مواقع، وتصميمات، وتسويق <em>يجلب لك العملاء.</em>', p: 'وكالة رقمية في بورسعيد، مصر، تعمل مع الشركات حول العالم.', cta: 'راسلنا على واتساب', work: 'شاهد أعمالنا' },
     statement: 'فريق واحد لموقعك وتصميماتك وتسويقك.',
     about: {
@@ -102,9 +108,15 @@ export const content = {
       ],
       plan: 'محتوى شهر كامل، مخطط مسبقًا',
     },
+    start: {
+      h: 'بتبدأ مشروعك؟ ابدأه صح.', p: 'ندعم الشركات الناشئة وأصحاب المشاريع الصغيرة بباقات متكاملة وأسعار مناسبة للبداية. موقعك وهوية البراند ومحتوى التسويق يتجهزون معًا، ليسهل على العملاء الوصول إليك من البداية.',
+      parts: [['موقعك', 'تصميم وبرمجة موقع يناسب نشاطك، متوافق مع الموبايل وسهل التعديل.'], ['هوية البراند', 'لوجو، وألوان، وصور غلاف، وقوالب بوستات في براند كيت واحد.'], ['محتوى التسويق', 'بوستات ونصوص وخطة محتوى تجذب الناس إليك.']],
+      note: 'نتفق على محتوى الباقة والسعر قبل أن نبدأ.', cta: 'اسأل عن الباقات', msg: 'مرحبًا نورث ويف ديجيتال، أبدأ مشروعًا جديدًا وأريد معرفة تفاصيل الباقات.',
+    },
     help: {
       h: 'كيف نقدر نساعدك؟', p: 'اختر ما يشبه وضع نشاطك، وسنكتب لك رسالة الواتساب.',
       list: [
+        ['أبدأ مشروعي من الصفر', 'نجمع لك الموقع والهوية والمحتوى في باقة واحدة بسعر مناسب للبداية.', 'باقة لمشروع جديد'],
         ['ليس لدي موقع حتى الآن', 'نصمم ونبني لك موقعًا يناسب نشاطك، ونجهز الدومين والإيميل الرسمي.', 'موقع جديد'],
         ['موقعي شكله قديم', 'نعيد تصميمه ليصبح سريعًا ومتوافقًا مع الموبايل وسهل التعديل.', 'إعادة تصميم موقعنا'],
         ['بوستاتي لا تبدو احترافية', 'نصمم بوستات وستوريز وإعلانات بنفس هوية البراند.', 'تصميمات السوشيال ميديا'],
@@ -150,7 +162,7 @@ export const content = {
     title: 'Northwave Digital: Websites, Designs und Marketing',
     desc: 'Northwave Digital ist eine Digitalagentur in Port Said, Ägypten, und arbeitet weltweit. Wir gestalten und entwickeln Websites, Social-Media-Designs, Texte und digitales Marketing.',
     skip: 'Zum Inhalt springen', menu: 'Menü', langs: 'Sprache',
-    nav: { about: 'Über uns', services: 'Leistungen', help: 'So helfen wir', work: 'Beispiele', process: 'Ablauf', contact: 'Kontakt' },
+    nav: { about: 'Über uns', services: 'Leistungen', start: 'Pakete', help: 'So helfen wir', work: 'Beispiele', process: 'Ablauf', contact: 'Kontakt' },
     hero: { h: 'Websites, Designs & Marketing, die <em>Kunden bringen.</em>', p: 'Eine Digitalagentur in Port Said, Ägypten, für Unternehmen weltweit.', cta: 'Per WhatsApp schreiben', work: 'Beispiele ansehen' },
     statement: 'Ein Team für Ihre Website, Ihre Designs und Ihr Marketing.',
     about: {
@@ -170,9 +182,15 @@ export const content = {
       ],
       plan: 'Ein Monat Content, im Voraus geplant',
     },
+    start: {
+      h: 'Sie gründen? Dann gleich richtig.', p: 'Wir unterstützen Start-ups und kleine Unternehmen mit Komplettpaketen zu Preisen, die zum Anfang passen. Website, Markenidentität und Marketing-Inhalte entstehen zusammen, damit Kunden Sie von Beginn an finden.',
+      parts: [['Ihre Website', 'Für Ihr Unternehmen gestaltet und entwickelt, mobilfreundlich und leicht zu pflegen.'], ['Ihre Markenidentität', 'Logo, Farben, Titelbilder und Post-Vorlagen in einem Brand-Kit.'], ['Ihre Marketing-Inhalte', 'Posts, Texte und ein Content-Plan, die Menschen zu Ihnen bringen.']],
+      note: 'Inhalt und Preis des Pakets legen wir gemeinsam fest, bevor wir beginnen.', cta: 'Pakete anfragen', msg: 'Hallo Northwave Digital, ich gründe ein Unternehmen und möchte mehr über Ihre Pakete erfahren.',
+    },
     help: {
       h: 'Wie können wir Ihnen helfen?', p: 'Wählen Sie aus, was auf Ihr Unternehmen zutrifft. Wir formulieren die WhatsApp-Nachricht für Sie.',
       list: [
+        ['Ich gründe gerade mein Unternehmen', 'Website, Identität und Inhalte in einem Paket, zu einem Preis, der zum Anfang passt.', 'Ein Paket für ein neues Unternehmen'],
         ['Ich habe noch keine Website', 'Wir gestalten und entwickeln eine passende Website und richten Domain und E-Mail ein.', 'Eine neue Website'],
         ['Meine Website wirkt veraltet', 'Wir machen sie schnell, mobilfreundlich und leicht zu pflegen.', 'Redesign unserer Website'],
         ['Meine Posts wirken nicht professionell', 'Wir erstellen Posts, Stories und Anzeigen passend zu Ihrer Marke.', 'Social-Media-Designs'],
@@ -218,7 +236,7 @@ export const content = {
     title: 'Northwave Digital : sites web, designs et marketing',
     desc: 'Northwave Digital est une agence digitale à Port-Saïd, en Égypte, qui travaille dans le monde entier. Sites web, design pour réseaux sociaux, contenus et marketing digital.',
     skip: 'Aller au contenu', menu: 'Menu', langs: 'Langue',
-    nav: { about: 'À propos', services: 'Services', help: 'Vous aider', work: 'Exemples', process: 'Méthode', contact: 'Contact' },
+    nav: { about: 'À propos', services: 'Services', start: 'Packs', help: 'Vous aider', work: 'Exemples', process: 'Méthode', contact: 'Contact' },
     hero: { h: 'Sites web, designs & marketing qui <em>vous apportent des clients.</em>', p: 'Une agence digitale à Port-Saïd, en Égypte, au service des entreprises du monde entier.', cta: 'Écrire sur WhatsApp', work: 'Voir les exemples' },
     statement: 'Une seule équipe pour votre site, vos visuels et votre marketing.',
     about: {
@@ -238,9 +256,15 @@ export const content = {
       ],
       plan: 'Un mois de contenu, planifié à l’avance',
     },
+    start: {
+      h: 'Vous vous lancez ? Partez du bon pied.', p: 'Nous accompagnons les startups et les petites entreprises avec des packs complets, à des prix adaptés aux débuts. Votre site, votre identité de marque et vos contenus marketing sont créés ensemble, pour que les clients vous trouvent dès le départ.',
+      parts: [['Votre site web', 'Conçu et développé pour votre activité, adapté au mobile et facile à mettre à jour.'], ['Votre identité de marque', 'Logo, couleurs, images de couverture et modèles de posts dans un kit de marque.'], ['Vos contenus marketing', 'Des posts, des textes et un plan de contenu qui attirent du monde.']],
+      note: 'Nous fixons ensemble le contenu du pack et son prix avant de commencer.', cta: 'Demander les packs', msg: 'Bonjour Northwave Digital, je lance mon entreprise et j’aimerais en savoir plus sur vos packs.',
+    },
     help: {
       h: 'Comment pouvons-nous vous aider ?', p: 'Choisissez ce qui correspond à votre entreprise. Nous rédigeons le message WhatsApp pour vous.',
       list: [
+        ['Je lance mon entreprise', 'Site, identité et contenus dans un seul pack, à un prix adapté aux débuts.', 'Un pack pour une nouvelle entreprise'],
         ['Je n’ai pas encore de site', 'Nous créons un site adapté à votre activité et configurons votre domaine et votre e-mail.', 'Un nouveau site web'],
         ['Mon site paraît dépassé', 'Nous le refaisons : rapide, adapté au mobile et facile à mettre à jour.', 'La refonte de notre site'],
         ['Mes posts ne font pas professionnels', 'Nous créons des posts, stories et publicités fidèles à votre marque.', 'Des visuels pour les réseaux sociaux'],

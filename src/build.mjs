@@ -106,6 +106,15 @@ ${langs.map(k => `<link rel="alternate" hreflang="${k}" href="${site}/${path(k)}
   </div></div>
 </section>
 
+<section class="teal start" id="start">${edge}
+  <div class="wrap">
+    <div class="sh"><h2 data-r>${c.start.h}</h2><p data-r>${c.start.p}</p></div>
+    <div class="pack">${c.start.parts.map(([h, p], i) => `
+      <article><div class="pv" aria-hidden="true">${[img('haven', 1440, 917), `<div class="bk">${mark()}<i></i><i></i><i></i><b>Aa</b></div>`, `<div class="fan">${post('coffee')}${post('bakery')}${post('gym')}</div>`][i]}</div><h3>${h}</h3><p>${p}</p></article>`).join('<span class="plus" aria-hidden="true"></span>')}</div>
+    <div class="sf" data-r><p>${c.start.note}</p><a class="btn dark" href="${esc(wa(c.start.msg))}" target="_blank" rel="noopener">${icon.wa}${c.start.cta}</a></div>
+  </div>
+</section>
+
 <section class="navy help" id="help">${edge}
   <div class="wrap">
     <h2 data-r>${c.help.h}</h2><p class="sub" data-r>${c.help.p}</p>
