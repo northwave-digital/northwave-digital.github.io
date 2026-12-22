@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://momenryan99.github.io/northwave-digital/sitemap.xml
