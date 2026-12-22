@@ -1,10 +1,13 @@
 // Builds the four language pages into site/. Run: node src/build.mjs
-import { writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
+import { writeFileSync, mkdirSync, copyFileSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { content, config } from './content.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const langs = Object.keys(content);
+// Changes whenever the file changes, so returning visitors never get a stale copy
+const ver = f => createHash('sha1').update(readFileSync(`${root}src/${f}`)).digest('hex').slice(0, 8);
 const digits = config.phone.replace(/\D/g, '');
 const site = config.siteUrl.replace(/\/$/, '');
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
@@ -60,7 +63,7 @@ ${langs.map(k => `<link rel="alternate" hreflang="${k}" href="${site}/${path(k)}
 <link rel="icon" href="${a}img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="${a}fonts/${l === 'ar' ? 'cairo' : 'space-grotesk'}.woff2" as="font" type="font/woff2" crossorigin>
 <script>${redirect}document.documentElement.className='js'+(matchMedia('(prefers-reduced-motion:reduce)').matches?'':' motion')</script>
-<link rel="stylesheet" href="${a}style.css">
+<link rel="stylesheet" href="${a}style.css?v=${ver('style.css')}">
 </head>
 <body>
 <a class="skip" href="#about">${c.skip}</a>
@@ -175,7 +178,7 @@ ${langs.map(k => `<link rel="alternate" hreflang="${k}" href="${site}/${path(k)}
 </section>
 </main>
 <a class="float" href="${esc(wa(c.help.hi0))}" target="_blank" rel="noopener" aria-label="${c.hero.cta}">${icon.wa}</a>
-<script src="${a}main.js"></script>
+<script src="${a}main.js?v=${ver('main.js')}"></script>
 </body>
 </html>
 `;
