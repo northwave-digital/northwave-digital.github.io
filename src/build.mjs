@@ -14,6 +14,7 @@ const path = l => (l === 'en' ? '' : l + '/');
 const mark = (cls = '') => `<svg class="mark ${cls}" viewBox="20 20 160 160" aria-hidden="true"><path class="wv" pathLength="1" d="M40 40C85 40 78 100 100 100S115 160 160 160"/><path class="b1" d="M40 160V40"/><path class="b2" d="M160 160V40"/></svg>`;
 const edge = `<svg class="edge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 52C190 10 330 84 540 48S880 4 1090 36S1330 66 1440 24V80H0Z"/></svg>`;
 const icon = {
+  li: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.500 3A1.500 1.500 0 0 0 3 4.500v15A1.500 1.500 0 0 0 4.500 21h15a1.500 1.500 0 0 0 1.500-1.500v-15A1.500 1.500 0 0 0 19.500 3Zm1.300 7h2.500v8H5.800Zm1.250-4a1.450 1.450 0 1 1 0 2.900 1.450 1.450 0 0 1 0-2.900ZM10 10h2.400v1.100c.4-.7 1.300-1.300 2.500-1.300 2.500 0 3.100 1.600 3.100 3.800V18h-2.500v-3.900c0-1 0-2.200-1.400-2.200s-1.600 1-1.600 2.100v4H10Z"/></svg>',
   wa: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.180-3 .800.800-2.900-.200-.300A8.200 8.200 0 1 1 12 20.200Zm4.700-6.100c-.260-.130-1.520-.750-1.760-.840-.230-.080-.400-.130-.570.130-.170.260-.660.840-.810 1-.150.170-.300.200-.560.070a7 7 0 0 1-3.500-3.060c-.260-.450.260-.420.750-1.400.080-.170.040-.310-.020-.440-.070-.130-.580-1.400-.800-1.900-.200-.500-.420-.430-.570-.440h-.490c-.170 0-.450.060-.680.320-.230.250-.900.870-.900 2.130s.920 2.470 1.040 2.640c.130.170 1.800 2.760 4.370 3.870 1.630.700 2.260.760 3.080.640.490-.070 1.520-.620 1.730-1.220.220-.600.220-1.110.150-1.220-.060-.110-.230-.170-.490-.300Z"/></svg>',
   arrow: '<svg class="ic arr" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>',
   check: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" d="M5 12.500l4.500 4.500L19 7.500"/></svg>',
@@ -165,12 +166,12 @@ ${langs.map(k => `<link rel="alternate" hreflang="${k}" href="${site}/${path(k)}
       <div class="ways">
         <div data-r><a href="${esc(wa(c.help.hi0))}" target="_blank" rel="noopener"><small>${c.contact.wa}</small><b dir="ltr">${config.phone}</b></a><button type="button" data-copy="+${digits}" data-done="${c.contact.copied}">${c.contact.copy}</button></div>
         <div data-r><a href="mailto:${config.email}"><small>${c.contact.mail}</small><b dir="ltr">${config.email}</b></a><button type="button" data-copy="${config.email}" data-done="${c.contact.copied}">${c.contact.copy}</button></div>
-        <p class="btns" data-r><a class="btn" href="${esc(wa(c.help.hi0))}" target="_blank" rel="noopener">${icon.wa}${c.hero.cta}</a><a class="btn ghost" href="tel:+${digits}">${c.contact.call}</a>${config.linkedin ? `<a class="btn ghost" href="${esc(config.linkedin)}" target="_blank" rel="noopener">${c.contact.li}</a>` : ''}</p>
+        <p class="btns" data-r><a class="btn" href="${esc(wa(c.help.hi0))}" target="_blank" rel="noopener">${icon.wa}${c.hero.cta}</a><a class="btn ghost" href="tel:+${digits}">${c.contact.call}</a>${config.linkedin ? `<a class="btn ghost" href="${esc(config.linkedin)}" target="_blank" rel="noopener">${icon.li}${c.contact.li}</a>` : ''}</p>
       </div>
       <div class="who" data-r>${img('momen', 600, 600, c.contact.name)}<div><small>${c.contact.role}</small><h3>${c.contact.name}</h3><p>${c.contact.bio}</p></div></div>
     </div>
   </div>
-  <footer class="wrap">${mark()}<span>© ${new Date().getFullYear()} Northwave Digital</span><span>${c.contact.place}</span>${switcher}</footer>
+  <footer class="wrap">${mark()}<span>© ${new Date().getFullYear()} Northwave Digital</span><span>${c.contact.place}</span>${config.linkedin ? `<a class="soc" href="${esc(config.linkedin)}" target="_blank" rel="noopener" aria-label="${c.contact.li}">${icon.li}</a>` : ''}${switcher}</footer>
 </section>
 </main>
 <a class="float" href="${esc(wa(c.help.hi0))}" target="_blank" rel="noopener" aria-label="${c.hero.cta}">${icon.wa}</a>

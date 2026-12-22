@@ -2,7 +2,7 @@
 
 export const config = {
   siteUrl: 'https://northwave-digital.github.io',      // e.g. 'https://northwave.example' — turns on canonical, hreflang and share-image tags
-  linkedin: '',     // full LinkedIn page URL — the LinkedIn link appears once this is filled in
+  linkedin: 'https://www.linkedin.com/company/northwave-digital',     // full LinkedIn page URL — the LinkedIn link appears once this is filled in
   email: 'momen.ryan99@gmail.com',
   phone: '+20 1016 331744',
   liner: 'https://chartering-tracker.onrender.com',
