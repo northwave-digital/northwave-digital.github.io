@@ -1,7 +1,7 @@
 // All text on the site. Edit here, then run: node src/build.mjs
 
 export const config = {
-  siteUrl: 'https://momenryan99.github.io/northwave-digital',      // e.g. 'https://northwave.example' — turns on canonical, hreflang and share-image tags
+  siteUrl: 'https://northwave-digital.github.io',      // e.g. 'https://northwave.example' — turns on canonical, hreflang and share-image tags
   linkedin: '',     // full LinkedIn page URL — the LinkedIn link appears once this is filled in
   email: 'momen.ryan99@gmail.com',
   phone: '+20 1016 331744',
