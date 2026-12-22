@@ -314,7 +314,7 @@ html:not(.js) .links,html:not(.js) .burger{display:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .motion .big.still path{animation:none;stroke-dasharray:none}
 .contact .two{align-items:start}
-@media(min-width:760px){.play{inset:0 0 0 48%}}
+@media(min-width:760px){.play{inset:0}}
 [dir=rtl] .hero h1 em{display:block}
 @media(max-width:899px){.rail{padding-bottom:26px}}
 .nf{width:110px;height:110px}

@@ -159,7 +159,7 @@ ${langs.map(k => `<link rel="alternate" hreflang="${k}" href="${site}/${path(k)}
 
 <section class="navy film">${edge}
   <div class="wrap"><h2 data-r>${c.film.h}</h2>
-  <div class="screen"><video src="${a}intro.mp4" poster="${a}img/poster.webp" preload="none" playsinline width="1280" height="720"></video><button class="play" type="button" aria-label="${c.film.play}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.200v13.600a.8.8 0 0 0 1.200.700l11-6.800a.8.8 0 0 0 0-1.400l-11-6.800a.8.8 0 0 0-1.200.700Z"/></svg></button></div></div>
+  <div class="screen"><video src="${a}intro-${l === 'ar' ? 'ar' : 'en'}.mp4" poster="${a}img/poster-${l === 'ar' ? 'ar' : 'en'}.webp" preload="none" playsinline width="1920" height="1080"></video><button class="play" type="button" aria-label="${c.film.play}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.200v13.600a.8.8 0 0 0 1.200.700l11-6.800a.8.8 0 0 0 0-1.400l-11-6.800a.8.8 0 0 0-1.200.700Z"/></svg></button></div></div>
 </section>
 
 <section class="paper process" id="process">${edge}

@@ -69,7 +69,7 @@ export const content = {
       alt: ['Liner: container rates search page', 'Liner: open vessel tonnage board'],
     },
     studio: { h: 'Social posts, ads & brand visuals', p: 'Designs that match your website, so your brand looks the same everywhere. Concept samples.', alt: 'Sample social media designs: restaurant, fashion, gym, real estate, shipping, café, beauty and bakery', kit: 'Logos, colours, cover images and post templates, all in one brand kit. Like the identity we made for Northwave Digital itself.' },
-    film: { h: 'Northwave in 45 seconds', play: 'Play the video' },
+    film: { h: 'Meet Northwave', play: 'Play the video' },
     process: {
       h: 'From first call to launch, in four clear steps.',
       list: [['Discover', 'We learn your business, your clients and your goals, and agree on scope, timeline and budget.'], ['Design', 'You see the look of your site and visuals first, and we refine it with you before building.'], ['Build & write', 'We develop the website, write the content and prepare your launch posts and creatives.'], ['Launch & grow', 'We go live, hand over everything and keep supporting your marketing month after month.']],
@@ -143,7 +143,7 @@ export const content = {
       alt: ['Liner: صفحة البحث عن أسعار الحاويات', 'Liner: لوحة السفن المتاحة'],
     },
     studio: { h: 'بوستات سوشيال وإعلانات وهوية بصرية', p: 'تصميمات بنفس هوية موقعك، ليظهر البراند بنفس الشكل في كل مكان. نماذج تجريبية.', alt: 'نماذج تصميمات سوشيال ميديا لمطعم وأزياء وجيم وعقارات وشحن وكافيه وتجميل ومخبز', kit: 'لوجو، وألوان، وصور غلاف، وقوالب بوستات، كلها في براند كيت واحد. مثل الهوية التي صممناها لنورث ويف ديجيتال نفسها.' },
-    film: { h: 'نورث ويف في 45 ثانية', play: 'شغّل الفيديو' },
+    film: { h: 'تعرّف على نورث ويف', play: 'شغّل الفيديو' },
     process: {
       h: 'من أول مكالمة حتى الإطلاق، في أربع خطوات واضحة.',
       list: [['نتعرّف', 'نفهم نشاطك وعملاءك وأهدافك، ونتفق على نطاق العمل والمدة والميزانية.'], ['نصمّم', 'ترى شكل موقعك وتصميماتك أولًا، ونعدّلها معك قبل البدء في البرمجة.'], ['نبني ونكتب', 'نبرمج الموقع، ونكتب المحتوى، ونجهّز بوستات وتصميمات الإطلاق.'], ['نطلق وننمو', 'نطلق الموقع، ونسلّمك كل شيء، ونستمر في دعم تسويقك شهرًا بعد شهر.']],
@@ -217,7 +217,7 @@ export const content = {
       alt: ['Liner: Suche nach Containerraten', 'Liner: Übersicht freier Schiffstonnage'],
     },
     studio: { h: 'Social-Posts, Anzeigen & Markenvisuals', p: 'Designs passend zu Ihrer Website, damit Ihre Marke überall gleich aussieht. Konzeptbeispiele.', alt: 'Beispiele für Social-Media-Designs: Restaurant, Mode, Fitness, Immobilien, Schifffahrt, Café, Kosmetik und Bäckerei', kit: 'Logos, Farben, Titelbilder und Post-Vorlagen in einem Brand-Kit. Wie die Identität, die wir für Northwave Digital selbst entworfen haben.' },
-    film: { h: 'Northwave in 45 Sekunden', play: 'Video abspielen' },
+    film: { h: 'Lernen Sie Northwave kennen', play: 'Video abspielen' },
     process: {
       h: 'Vom ersten Gespräch bis zum Launch in vier klaren Schritten.',
       list: [['Verstehen', 'Wir lernen Ihr Unternehmen, Ihre Kunden und Ziele kennen und legen Umfang, Zeitplan und Budget fest.'], ['Gestalten', 'Sie sehen zuerst das Design Ihrer Website und Visuals, und wir verfeinern es mit Ihnen vor der Umsetzung.'], ['Umsetzen & Texten', 'Wir entwickeln die Website, schreiben die Inhalte und bereiten Launch-Posts und Werbemittel vor.'], ['Launch & Wachstum', 'Wir gehen live, übergeben alles und unterstützen Ihr Marketing Monat für Monat.']],
@@ -291,7 +291,7 @@ export const content = {
       alt: ['Liner : recherche de tarifs conteneurs', 'Liner : tableau des navires disponibles'],
     },
     studio: { h: 'Posts, publicités & visuels de marque', p: 'Des visuels assortis à votre site, pour une marque cohérente partout. Exemples conceptuels.', alt: 'Exemples de visuels : restaurant, mode, sport, immobilier, transport maritime, café, beauté et boulangerie', kit: 'Logos, couleurs, images de couverture et modèles de posts, réunis dans un kit de marque. Comme l’identité que nous avons créée pour Northwave Digital.' },
-    film: { h: 'Northwave en 45 secondes', play: 'Lire la vidéo' },
+    film: { h: 'Découvrez Northwave', play: 'Lire la vidéo' },
     process: {
       h: 'Du premier appel au lancement, en quatre étapes claires.',
       list: [['Comprendre', 'Nous découvrons votre activité, vos clients et vos objectifs, puis fixons ensemble périmètre, délais et budget.'], ['Concevoir', 'Vous voyez d’abord le design de votre site et de vos visuels, et nous l’affinons avec vous avant de développer.'], ['Développer & rédiger', 'Nous développons le site, rédigeons les contenus et préparons vos posts et visuels de lancement.'], ['Lancer & grandir', 'Nous mettons en ligne, vous remettons tout et accompagnons votre marketing mois après mois.']],
